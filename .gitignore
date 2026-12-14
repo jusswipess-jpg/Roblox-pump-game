@@ -1,0 +1,11 @@
+# Built place files (source of truth is src/)
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.lock
+sourcemap.json
+Packages/
+ServerPackages/
+.DS_Store
+.env
